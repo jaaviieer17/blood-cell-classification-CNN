@@ -34,7 +34,7 @@ This project implements and compares several CNN architectures to classify blood
 
 Open the notebook in Google Colab and run all cells. The dataset is downloaded automatically.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jaaviieer17/blood-cell-classification-CNN/blob/main/blood_cell_classification_CNN.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/javier-pascual-collado/blood-cell-classification-CNN/blob/main/blood_cell_classification_CNN.ipynb)
 
 ## Author
 
